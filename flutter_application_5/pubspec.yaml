@@ -10,14 +10,44 @@ dependencies:
   flutter:
     sdk: flutter
   cupertino_icons: ^1.0.8
-
+  flutter_native_splash: ^2.4.8
+  firebase_core: ^5.1.0
+  cloud_firestore: ^7.1.0
+  flutter_map: ^8.3.2
+  latlong2: ^0.10.1
+  camera: ^0.12.2
+  path_provider: ^2.1.6
 dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.4
 
 flutter:
   uses-material-design: true
 
   assets:
-    - assets/images/
+    - assets/images/turismo.webp
+    - assets/images/turismo_splash.png
+    - assets/images/app_icon.png
+    - data/products.json
+
+flutter_native_splash:
+  web: false
+  color: "#F7F1E8"
+  image: assets/images/turismo_splash.png
+  fullscreen: true
+  android_gravity: center
+  ios_content_mode: center
+  android_12:
+    color: "#F7F1E8"
+    image: assets/images/turismo_splash.png
+    icon_background_color: "#F7F1E8"
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/images/app_icon.png
+  adaptive_icon_background: "#F7F1E8"
+  adaptive_icon_foreground: assets/images/app_icon.png
+  remove_alpha_ios: true

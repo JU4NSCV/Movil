@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "935886722016",
+    "project_id": "movil-7mo",
+    "storage_bucket": "movil-7mo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:935886722016:android:6b01337c77eefb9b629185",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_5"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDvZ2wRnu1jb68xXLe7Tvw4Gn5qLhgfQhI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

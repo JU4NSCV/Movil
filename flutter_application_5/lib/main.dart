@@ -1,9 +1,24 @@
+import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter_application_5/screens/home.dart';
-import 'package:flutter_application_5/screens/second.dart';
-import 'package:flutter_application_5/screens/third.dart';
+import 'firebase_options.dart';
+import 'screens/home.dart';
+import 'screens/imagenes.dart';
+import 'screens/columnas.dart';
+import 'screens/filas.dart';
+import 'screens/second.dart';
+import 'screens/third.dart';
+import 'screens/productos.dart';
+import 'screens/camara.dart';
+import 'pages/list_lugares.dart';
+import 'pages/add_lugares.dart';
+import 'pages/edit_lugares.dart';
+import '/splash.dart';
 
-void main() {
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await Firebase.initializeApp(
+    options: DefaultFirebaseOptions.currentPlatform,
+  );
   runApp(const MyApp());
 }
 
@@ -16,13 +31,22 @@ class MyApp extends StatelessWidget {
       title: 'Flutter Demo',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
+        colorScheme: ColorScheme.fromSeed(
+            seedColor: const Color.fromARGB(255, 176, 86, 58)),
       ),
-      home: const Home(),
+      home: const Splash(),
       routes: {
         '/home': (context) => const Home(),
-        '/screen2': (context) => const Second(),
+        '/imagenes': (context) => const Imagenes(),
+        '/columnas': (context) => const Columnas(),
+        '/filas': (context) => const Filas(),
+        '/second': (context) => const Second(),
         '/third': (context) => const Third(),
+        '/productos': (context) => const Productos(),
+        '/camara': (context) => const Camara(),
+        '/lugares': (context) => const ListLugares(),
+        '/add': (context) => const AddLugar(),
+        '/edit': (context) => const EditLugar(),
       },
     );
   }
